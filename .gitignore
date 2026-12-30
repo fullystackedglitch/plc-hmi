@@ -1,0 +1,16 @@
+# Made while running. These hold passwords, keys and access codes: never commit them
+access.json*
+settings.json*
+secret/
+tunnel.*
+cert.pem
+*.key
+.env
+*.log
+*.new
+*.bad
+# Unpacked binaries and caches
+/cloudflared
+/python/
+__pycache__/
+.DS_Store
